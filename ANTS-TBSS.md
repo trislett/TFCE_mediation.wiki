@@ -12,7 +12,8 @@ Creation of the TBSS skeleton using ANTS. There is two steps:
 
 `mkdir FAimages; mkdir T1images`
 
-2. move FA images to folder
+2. Move FA images to folder
+
 `mv *_FA.nii.gz FAimages/`
 
 3. convert normalized freesurfer t1 weighted image to nifti, rename, and copy to T1_images. The subjects must match what's in the freesurfer $SUBJECTS_DIR.
