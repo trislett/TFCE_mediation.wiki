@@ -2,6 +2,10 @@ Creation of the TBSS skeleton using ANTS. There are essentially two steps:
 (a) Inter-modality, intrasubject registration of the DWI image to subject T1w image
 (b) Non-linear registration of subject T1w image the MNI152 1mm brain template
 
+These steps assume that $TFCE_mediation variable has been exported to the environment.
+
+E.g., `export TFCE_mediation=/path/to/tfce_mediation/clone/directory`
+
 * Read/cite: Tustison NJ, Avants BB, Cook PA, Kim J, Whyte J, Gee JC, Stone JR. Logical circularity in voxel-based analysis: normalization strategy may induce statistical bias. Hum Brain Mapp. 2014 Mar;35(3):745-59. doi: 10.1002/hbm.22211. 
 
 * Read this post from the ANTS forum: https://sourceforge.net/p/advants/discussion/840261/thread/e6fc9a8c/
