@@ -33,4 +33,5 @@ Creation of the TBSS skeleton using ANTS. There is two steps:
 `$TFCE_mediation/tfce_mediation/misc_scripts/create_skeleton.sh -t 0.2 -m -s`
 
 6. Run statistics using TFCE_mediation or randomise.
+
 Note, ANTS binaries and scripts, as well the FSL binaries must be in your PATH. If not, add them to your bashrc, or edit the bash scripts accordingly (i.e., in nl_FAtoStd.sh, and in create_skeleton.sh)
