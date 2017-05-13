@@ -29,13 +29,17 @@ mv *_FA.nii.gz FAimages/
 3. convert normalized freesurfer t1 weighted image to nifti, rename, and copy to T1_images. The subjects must match what's in the freesurfer $SUBJECTS_DIR.
 
 ```
-for i in $(cat subjects); do echo mri_convert $SUBJECTS_DIR/${i}/mri/brainmask.mgz T1images/${i}_T1_brain.nii.gz --out_orientation RAS; done | parallel -j 8
+for i in $(cat subjects); do 
+   echo mri_convert $SUBJECTS_DIR/${i}/mri/brainmask.mgz T1images/${i}_T1_brain.nii.gz --out_orientation RAS; 
+done | parallel -j 8
 ```
 
 3. echo nl_FAtoStd.sh for all subjects (FA to T1 using MI; T1 to Standard image using SyN)
 
 ```
-for i in $(cat subjects); do echo $TFCE_mediation/tfce_mediation/misc_scripts/nl_FAtoStd.sh ${PWD}/FAimages/${i}*FA*z ${PWD}/T1images/${i}*T1*z ${FSLDIR}/data/standard/MNI152_T1_1mm_brain.nii.gz; done > cmd_FAtoStd
+for i in $(cat subjects); do 
+   echo $TFCE_mediation/tfce_mediation/misc_scripts/nl_FAtoStd.sh ${PWD}/FAimages/${i}*FA*z ${PWD}/T1images/${i}*T1*z ${FSLDIR}/data/standard/MNI152_T1_1mm_brain.nii.gz; 
+done > cmd_FAtoStd
 ```
 
 4. Use your favourite tool for parallelization (htcondor used here). Note, this step will use a lot of disk space.
