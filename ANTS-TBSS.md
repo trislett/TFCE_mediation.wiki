@@ -4,7 +4,7 @@ Creation of the TBSS skeleton using ANTS. There are essentially two steps:
 
 These steps assume that $TFCE_mediation variable has been exported to the environment.
 
-E.g., `export TFCE_mediation=/path/to/tfce_mediation/clone/directory`
+E.g., ```export TFCE_mediation=/path/to/tfce_mediation/clone/directory```
 
 * Read/cite: Tustison NJ, Avants BB, Cook PA, Kim J, Whyte J, Gee JC, Stone JR. Logical circularity in voxel-based analysis: normalization strategy may induce statistical bias. Hum Brain Mapp. 2014 Mar;35(3):745-59. doi: 10.1002/hbm.22211. 
 
@@ -12,9 +12,9 @@ E.g., `export TFCE_mediation=/path/to/tfce_mediation/clone/directory`
 
 1. Output subjects names to test file (one per line)
 
-`for i in *_FA.nii.gz; do echo $(basename $i _FA.nii.gz); done > subjects`
+```for i in *_FA.nii.gz; do echo $(basename $i _FA.nii.gz); done > subjects```
 
-`mkdir FAimages; mkdir T1images`
+```mkdir FAimages; mkdir T1images```
 
 2. Move FA images to folder
 
