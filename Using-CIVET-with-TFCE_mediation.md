@@ -32,4 +32,4 @@ mv rh_cortical_thickness_for_all_subjects.csv.mgh rh.all.thickness.03B.mgh
 Note: make sure use the -a option (Load custom adjacency set) for 'step1' analyses.
 
 ### 5. View results 
-After statistical analysis, *mgh in the output folder can converted back to text file using 'tm_mgh_txt_converter.py -s'. Otherwise, the results can be visualized in freeview or converted to *.ply object for viewing in Blender etc. 
+After statistical analysis, *mgh in the output folder can converted back to text file using 'tm_mgh_txt_converter.py -s'. Otherwise, the results can be visualized in freeview or convert to *.ply object for viewing in Blender etc. 
