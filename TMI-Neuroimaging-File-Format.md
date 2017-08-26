@@ -87,3 +87,6 @@ followed by the binary or ascii formatted data.
 ## ASCII or binary format
 In the ASCII version of the format, the array are written out by white space (note, adjacency sets are not support in ASCII formate). In the binary version, the data is simply packed closely together at the 'endianness' specified in the header and with the data types given in the 'property' records of the header.
 
+## TMI I/O for python
+
+See [tm_io.py]()
