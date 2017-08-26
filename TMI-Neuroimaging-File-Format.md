@@ -2,7 +2,16 @@
 
 **Basic Description and Motivation:**
  
-TMI (TFCE_mediation Image) is a neuroimaging file format. It designed for group level and multimodal analyses using voxel based images (e.g. Nifti), and surface based images (e.g., Freesurfer MGH). The TMI file format is a very fast, space conscious, and expandable (i.e., other object/properties could be incorporated such as graph metrics). It is similar to the [PLY (file format)](https://en.wikipedia.org/wiki/PLY_(file_format)). Currently, a variety of object/properties can be incorporated into a single file including: (1) Voxel or Vertex data, (2) Masks, (3) Affines, (4) Triangular meshes / surfaces , (5) Adjacency sets, and (6) Subject/contrast names. Importantly, the objects are kept in same standard space regardless of the object type. Furthermore, TMI files record history of any action on the files so any manipulation or analyses are date stamped and the file can be 'rolled-back' to an earlier data if necessary. They also has an easily accessible header regardless of the file is in binarized (default) or in ascii format.
+TMI (TFCE_mediation Image) is a neuroimaging file format. It designed for group level and multimodal analyses using voxel based images (e.g. Nifti), and surface based images (e.g., Freesurfer MGH). The TMI file format is a very fast, space conscious, and expandable (i.e., other object/properties could be incorporated such as graph metrics). It is similar to the [PLY (file format)](https://en.wikipedia.org/wiki/PLY_(file_format)). Currently, a variety of object/properties can be incorporated into a single file including: 
+
+(1) Voxel or Vertex data, 
+(2) Masks, 
+(3) Affines, 
+(4) Triangular meshes / surfaces , 
+(5) Adjacency sets, and 
+(6) Subject/contrast names. 
+
+Importantly, the objects are kept in same standard space regardless of the object type. Furthermore, TMI files record history of any action on the files so any manipulation or analyses are date stamped and the file can be 'rolled-back' to an earlier data if necessary. They also has an easily accessible header regardless of the file is in binarized (default) or in ascii format.
 
 ## The file format
 
