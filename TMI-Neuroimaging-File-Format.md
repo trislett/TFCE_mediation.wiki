@@ -1,4 +1,4 @@
-# The TMI (TFCE_mediation Image) File Type
+# The TMI (TFCE_mediation Image) File Format
 
 **Basic Description and Motivation:**
  
