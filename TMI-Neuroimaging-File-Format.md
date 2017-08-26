@@ -89,4 +89,4 @@ In the ASCII version of the format, the array are written out by white space (no
 
 ## TMI I/O for python
 
-See [tm_io.py](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/tm_io.py)
+See [tfce_medation/tm_io.py](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/tm_io.py)
