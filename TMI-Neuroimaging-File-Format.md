@@ -32,14 +32,17 @@ that identifies the file as a TMI file. The second line indicates which variatio
 
 Comments may be placed in the header.
 
-The 'element' keyword introduces a description of how some particular data element is stored. TMI currently supports the following element
+The 'element' keyword introduces a description of how some particular data element is stored. TMI currently supports the following elements:
 
+_data_array: The masked data for all modalities time the number of subjects_
 ```
 element data_array
 dtype float32
 nbytes n
 datashape n (data length) X n (subjects/contrasts)
 ```
+
+_masking_array: The masks denoting non-zero data for all modalities_
 ```
 element masking_array
 dtype uint8 # for binarized masks
@@ -47,6 +50,9 @@ nbytes n
 nmasked n 
 maskshape X Y Z
 ```
+
+
+_affine: The 4x4 affine arrays for all the masks_
 ```
 element affine
 dtype float32
