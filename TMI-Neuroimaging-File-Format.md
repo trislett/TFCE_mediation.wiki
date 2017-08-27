@@ -72,7 +72,7 @@ nbytes n
 adjlength n
 ```
 ```
-element subject_id
+element column_id
 dtype str
 nbytes n
 listlength n
