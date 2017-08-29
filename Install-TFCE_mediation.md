@@ -1,0 +1,41 @@
+# Dependencies #
+
+TFCE_mediation should work with any UNIX based system. It has been tested on Ubuntu 14.04 and 16.04, Arch Linux, and OSX   
+   
+### Required
+
+* If TkInter is not already installed: [python-tk](https://wiki.python.org/moin/TkInter)
+
+For debian based systems:
+```sudo apt-get install python-tk```
+
+### Recommended
+
+* [FSL](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki)
+* [Neurodebian repository](http://neuro.debian.net/)
+* [PIP](https://pip.pypa.io/en/stable/installing/)
+
+### Recommended for parallelization:
+
+* [GNU Parallel](http://www.gnu.org/software/parallel/)
+
+or
+
+* For personal installation of [HTCondor](https://research.cs.wisc.edu/htcondor/) (i.e., Condor), you can follow the instructions [here](http://neuro.debian.net/blog/2012/2012-03-09_parallelize_fsl_with_condor.html)
+
+# Installation
+
+
+PIP Install (recommended) The python dependencies will automatically be installed.
+```
+sudo pip install tfce-mediation
+```
+OR 
+
+Install from source (requires the following python packages: numpy, scipy, matplotlib, nibabel, cython, scikit-learn, joblib):
+
+```
+git clone https://github.com/trislett/TFCE_mediation.git
+cd TFCE_mediation
+sudo python setup.py install
+```
