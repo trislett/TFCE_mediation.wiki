@@ -56,7 +56,8 @@ Outputs:
 
 
 Note, different mediation models can be performed.
-![Mediation type schematic](tfce_mediation/doc/mediation_type.png "Schematic")
+
+![Mediation type schematic](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/doc/mediation_type.png "Schematic")
 
 
 ### 5) Permuation Testing (Randomization)
