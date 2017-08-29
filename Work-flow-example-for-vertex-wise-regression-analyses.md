@@ -6,7 +6,7 @@
 
 
 ```
-tfce_mediation step0-vertex -i subjectslist.csv area -p
+tfce_mediation step0-vertex -i subjectslist.csv area -p 8
 ```
 
 Explanation:
@@ -15,6 +15,7 @@ Perform a spherical surface registration for each subject to the fsaverage resam
 Inputs:
 * subjectslist.csv (a text file contain one column of subject IDs. Note, the IDs must match those in the $SUBJECTS_DIR folder.)
 * area (the surface to include in the analysis. For basic use, this should be area or thickness)
+* -p 8 (use parallel processing with 8 threads)
 
 Outputs:
 * ?h.all.area.00.mgh (all subjects to the fsaverage template using spherical registration)
