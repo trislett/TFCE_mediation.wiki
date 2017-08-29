@@ -1,4 +1,4 @@
-# Example work-flow for voxel mediation analyses ###
+# Voxel-wise mediation analyses ###
 
 ### 1) Preprocess a 4D volume. For instance using [TBSS](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/TBSS/UserGuide). 
 
