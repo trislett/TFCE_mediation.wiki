@@ -1,8 +1,8 @@
-### Example work-flow for vertex regression analyses ###
+# vertex-wise regression analyses
 
-1) Run standard [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki) (for vertex-based analyses) recon-all preprocessing of T1-weighted images.
+### 1) Run standard [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki) (for vertex-based analyses) recon-all preprocessing of T1-weighted images.
 
-2) Spherical registration
+### 2) Spherical registration
 
 
 ```
@@ -20,7 +20,7 @@ Outputs:
 * ?h.all.area.00.mgh (all subjects to the fsaverage template using spherical registration)
 * ?h.all.area.03B.mgh (the above file after 3mm FWHM smoothing of the surface)
 
-3) Optional: Box-Cox transformation
+### 3) Optional: Box-Cox transformation
 
 ```
 tm_tools vertex-box-cox-transform -i lh.all.area.00.mgh 8
@@ -44,7 +44,7 @@ Outputs:
 * ?h.all.area.00.boxcox.mgh (Box-Cox transformed image)
 * ?h.all.area.03B.boxcox.mgh (Box-Cox transformed image after 3mm FWHM smoothing)
 
-4) Optional: orthonormalizing the regressors
+### 4) Optional: orthonormalizing the regressors
 
 ```
 tm_tools regressor-tools -i predictors.csv covariates.csv -o -s
@@ -61,7 +61,7 @@ Outputs:
 * predictors_orthogonized.csv (orthogonormalized regressors of interest)
 * covariates_orthogonized.csv (orthogonormalized regressors of no interest)
 
-5) Multiple Regression
+### 5) Multiple Regression
 
 ```
 tfce_mediation step1-vertex-regress -i predictors_orthogonized.csv covariates_orthogonized.csv -s area
@@ -83,7 +83,7 @@ Outputs:
 * output_area/negtstat_area_?h_con?_TFCE.mgh (TFCE transformed negative t-statistic image)
 * output_area/max_TFCE_contrast_values.csv (The max TFCE value for the positive and negative contrast(s))
 
-6) Permuation Testing (Randomization)
+### 6) Permuation Testing (Randomization)
 
 ```
 tfce_mediation step2-randomise-parallel --vertex area -n 10000 -p 8
@@ -100,7 +100,7 @@ Input:
 Output:
 * output/perm_Tstat_area/perm_tstat_con?_TFCE_maxVertex.csv (the maximum TFCE value among all vertices of the entire cortex for each permutation. It is used to correct for family-wise error)
 
-7) Apply family-wise error rate correction
+### 7) Apply family-wise error rate correction
 
 ```
 cd output
@@ -119,7 +119,7 @@ Input:
 Output:
 * tstat_area_?h_con?_TFCE_FWEcorrP.mgh (1-P(FWE) corrected image)
 
-8) View results
+### 8) View results
 
 ```
 tm_tools vertex-freeview-quick -i tstat_area_lh_con1_TFCE_FWEcorrP.mgh tstat_area_rh_con1_TFCE_FWEcorrP.mgh
