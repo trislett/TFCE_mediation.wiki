@@ -1,4 +1,4 @@
-# Voxel-wise mediation analyses ###
+# Voxel-wise Mediation Analyses ###
 
 ### 1) Preprocess a 4D volume. For instance using [TBSS](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/TBSS/UserGuide). 
 
