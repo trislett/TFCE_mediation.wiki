@@ -28,7 +28,7 @@ or
 
 PIP Install (recommended) The python dependencies will automatically be installed.
 ```
-sudo pip install tfce-mediation
+sudo pip install -U tfce-mediation
 ```
 OR 
 
