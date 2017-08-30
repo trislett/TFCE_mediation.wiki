@@ -62,6 +62,6 @@ Quick install:
 ```
 git clone https://github.com/trislett/tm_addons.git
 cd tm_addons
-echo export TM_ADDONS=$PWD >> ~/.bashrc
-bash download_9mm_geodesic_fwhm_files.sh
+echo export TM_ADDONS=$PWD >> ~/.bashrc # optional
+bash download_9mm_geodesic_fwhm_files.sh # download geodesic support files
 ```
