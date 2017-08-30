@@ -39,3 +39,29 @@ git clone https://github.com/trislett/TFCE_mediation.git
 cd TFCE_mediation
 sudo python setup.py install
 ```
+
+# Optional components for TFCE_mediation
+
+### [TMI_Viewer](https://github.com/trislett/tmi_viewer): Vertex/Voxel Rendering for TMI files
+
+Quick install:
+
+For Ubuntu:
+```sudo apt-get install vtk6 python-vtk```
+
+For OSX:
+```brew install vtk```
+
+Install using PIP:
+```sudo -H pip install -U tmi_viewer```
+
+### [TM_ADDONS](https://github.com/trislett/tm_addons): Support files for Geodesic FWHM smoothing, Blender Scenes for PLY images, and more.
+
+Quick install:
+
+```
+git clone https://github.com/trislett/tm_addons.git
+cd tm_addons
+echo export TM_ADDONS=$PWD >> ~/.bashrc
+bash download_9mm_geodesic_fwhm_files.sh
+```
