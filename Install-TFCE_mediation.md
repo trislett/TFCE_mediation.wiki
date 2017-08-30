@@ -40,7 +40,7 @@ cd TFCE_mediation
 sudo python setup.py install
 ```
 
-# Optional components for TFCE_mediation
+## Optional components for TFCE_mediation
 
 ### [TMI_Viewer](https://github.com/trislett/tmi_viewer): Vertex/Voxel Rendering for TMI files
 
