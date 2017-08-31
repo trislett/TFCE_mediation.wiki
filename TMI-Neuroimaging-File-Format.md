@@ -59,24 +59,32 @@ dtype float32
 nbytes n
 affineshape X Y
 ```
+
+_vertex: Nx3 array of vertices
 ```
 element vertex
 dtype float32
 nbytes n
 vertexshape X Y
 ```
+
+_face: Nx3 array of faces
 ```
 element face
 dtype uint32
 nbytes n
 faceshape X Y
 ```
+
+_adjacency_object: adjacency set for each mask (pickle object)
 ```
 element adjacency_object 
 dtype python_object # these are pickle objects
 nbytes n
 adjlength n
 ```
+
+_column_id: list of subjects or contrasts contained in the TMI file
 ```
 element column_id
 dtype str
