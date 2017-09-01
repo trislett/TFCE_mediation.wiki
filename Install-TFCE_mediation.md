@@ -39,6 +39,7 @@ git clone https://github.com/trislett/TFCE_mediation.git
 cd TFCE_mediation
 sudo python setup.py install
 ```
+Note: for OSX you may need to turn off [SIP](http://osxdaily.com/2015/10/05/disable-rootless-system-integrity-protection-mac-os-x/) or use geodesic FWHM smoothing in step0-vertex instead of Freesurfer's surface smoothing.
 
 ## Optional components for TFCE_mediation
 
