@@ -6,7 +6,7 @@ Say that your study includes five different types data (4 freesurfer surface pro
 
 Note: all data MUST have the same subject of subjects.
 
-In your current directory, you should have:
+In your current directory, an example of data files from multiple modalities would be:
 
 **Vertex-based:**
 * Surface area (?h.all.area.03B.mgh)
