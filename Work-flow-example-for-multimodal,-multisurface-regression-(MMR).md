@@ -53,3 +53,5 @@ Explanation: The all.multimodal.tmi file is appended to included adjacency set f
 ```
 tm_multimodal read-tmi-header -i all.multimodal.tmi 
 ```
+
+_Did you make a mistake with appending the tmi? No problem! TMI files have a history function. Just 'roll-back' the file to an earlier version using_ `tm_multimodal edit-tmi --revert {time-point}`
