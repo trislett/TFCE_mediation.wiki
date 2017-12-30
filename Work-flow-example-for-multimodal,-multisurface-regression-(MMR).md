@@ -59,4 +59,12 @@ _Did you make a mistake with appending the TMI file? No problem! TMI files have 
 
 ### 2) Statistical analysis using _tm_multimodal mmr_ OR _tm_multimodal mmr-lr_
 
-The mmr (multimodal, multisurface regression) and mmr-lr (mmr low ram) scripts perform the regression, randomisation, and correct images for multiple comparison among **all** surfaces (vertex or voxel-based).
+The mmr (multimodal, multisurface regression) and mmr-lr (mmr low ram) scripts perform the regression, randomisation, and correct images for multiple comparison among **all** surfaces (vertex or voxel-based). The main difference between mmr and mmr-lr is that mmr performs TFCE across the entire dataset which can be RAM intensive. Conversely, mmr-lr creates memory-mapped files for each surface/adjacency set/etc. and runs them separately. This allows more parallel process for randomisation; therefore, mmr-lr is theoretically faster (and recommended).
+
+Two steps are necessary: analysis/randomisation, FWER correction
+
+(1) Statistical analysis using mmr-lr
+
+```
+tm_multimodal mmr-lr -i_tmi all.multimodal.tmi -i predictor_resids.csv -c covars_std_dm.csv -sa 0 1 0 1 0 1 0 1 2 --tfce 2 .67 2 1 -st 0 0 0 0 0 0 0 0 1 -os -n 10000 -p 12
+```
