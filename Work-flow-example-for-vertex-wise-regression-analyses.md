@@ -126,3 +126,10 @@ Output:
 tm_tools vertex-freeview-quick -i tstat_area_lh_con1_TFCE_FWEcorrP.mgh tstat_area_rh_con1_TFCE_FWEcorrP.mgh
 
 ```
+OR using [tmi_viewer](https://github.com/trislett/tmi_viewer).
+
+```
+tmi_viewer --no-tmi -ifs $SUBJECTS_DIR/fsaverage/surf/lh.pial tstat_area_lh_con1_TFCE_FWEcorrP.mgh r-y \
+-ifs $SUBJECTS_DIR/fsaverage/surf/rh.pial tstat_area_rh_con1_TFCE_FWEcorrP.mgh r-y \
+-ss 6 -stype taubin
+```
