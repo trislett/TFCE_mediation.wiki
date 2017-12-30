@@ -24,8 +24,8 @@ The TMI file will have to be created in multiple steps.
 ```
 tm_multimodal create-tmi -o all.multimodal.tmi \
 -i ?h.all.area.03B.mgh ?h.all.thickness.03B.mgh ?h.all.ICVF.03B.mgh ?h.all.nbackS8.03B.mgh \
--i_fs $TFCE_mediation/adjacency_sets/?h.midthickness $TFCE_mediation/adjacency_sets/?h.midthickness $TFCE_mediation/adjacency_sets/?h.midthickness $TFCE_mediation/adjacency_sets/?h.midthickness \ 
--i_adj $TFCE_mediation/adjacency_sets/?h_adjacency_dist_3.0_mm.npy
+-i_fs $TFCE_mediation/tfce_mediation/adjacency_sets/?h.midthickness $TFCE_mediation/tfce_mediation/adjacency_sets/?h.midthickness $TFCE_mediation/tfce_mediation/adjacency_sets/?h.midthickness $TFCE_mediation/tfce_mediation/adjacency_sets/?h.midthickness \ 
+-i_adj $TFCE_mediation/tfce_mediation/adjacency_sets/?h_adjacency_dist_3.0_mm.npy
 ```
 
 Explanation: In total eight surfaces have been included in the file (left and right hemisphere for each modality). For each surface, a corresponding surface objects must be added. In this case, the midthickness project fsaverage that is packaged with TFCE_mediation. Last, one set of adjacency objects is added for the left and right hemispheres. Again in this case, the adjacency set is the one packaged with TFCE_mediation and it is the adjacency geodesic distance based on the midthickness surface object.
@@ -55,3 +55,8 @@ tm_multimodal read-tmi-header -i all.multimodal.tmi
 ```
 
 _Did you make a mistake with appending the TMI file? No problem! TMI files have a history function. Just 'roll-back' the file to an earlier version using_ `tm_multimodal edit-tmi --revert {time-point}`
+
+
+### 2) Statistical analysis using _tm_multimodal mmr_ OR _tm_multimodal mmr-lr_
+
+The mmr (multimodal, multisurface regression) and mmr-lr (mmr low ram) scripts perform the regression, randomisation, and correct images for multiple comparison among **all** surfaces (vertex or voxel-based).
