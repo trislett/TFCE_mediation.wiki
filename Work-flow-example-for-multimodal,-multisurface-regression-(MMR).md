@@ -88,3 +88,17 @@ Outputs:
 * output_all.multimodal/stats_all.multimodal.tmi (the uncorrected stats file containing the T-stats (or Z stats for mediation), positive TFCE transformed T-stats, negative TFCE transformed T-stats)
 * output_all.multimodal/output_stats_all.multimodal.tmi/perm_maxTFCE_surf{SURF#}_tcon1.csv (the output permutation file for each surface)
 
+(2) Correct the stats file for family-wise error rate among all images modalities.
+
+If you are going to view your stats using TMI viewer (highly recommended). Otherwise, there's two options: (a) use the -op option to output PLY files with vertex painting for each surface (even the white matter skeleton stats) that can viewed using blender, meshlab, or any other 3D viewer. (b) use the '--outtype auto' output the stats files as mgh or nifti files depending if the images were originally vertex or voxel based.
+
+```
+cd output_all.multimodal/
+tm_multimodal mmr -i_tmi stats_all.multimodal.tmi -mfwe
+```
+
+[Recommended] (3) View the results using [tmi_viewer](https://github.com/trislett/tmi_viewer)!
+
+If not installed, the instructions are at the bottom [here](https://github.com/trislett/TFCE_mediation/wiki/Install-TFCE_mediation)
+
+![Splash type schematic](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/doc/tmi_viewer_multimodal.png "Schematic")
