@@ -68,3 +68,21 @@ Two steps are necessary: analysis/randomisation, FWER correction
 ```
 tm_multimodal mmr-lr -i_tmi all.multimodal.tmi -i predictor_resids.csv -c covars_std_dm.csv -sa 0 1 0 1 0 1 0 1 2 --tfce 2 .67 2 1 -st 0 0 0 0 0 0 0 0 1 -os -n 10000 -p 12
 ```
+
+Inputs:
+* all.multimodal.tmi (TMI file)
+* predictor_resids.csv (residuals of the variable of interest)
+* covars_std_dm.csv (unit variance and demean covariates file)
+
+Input explanation:
+* _-sa_ specifies the adjacency sets to be used with each surface. In this case, the left and right side for each surface (the first eight inputs), the last one is for the TBSS skeleton (26 neighbour connectivity).
+* _--tfce_ specifies the TFCE settings of H and E. It must be entered in pairs. In this case, the first [0] setting is for the surface (2 .67), and the second [1] setting (2 1) is for analysis using the TBSS skeleton.
+* _-st_ specifies the TFCE settings to be used with each surface. In this case, the first eight surfaces use the '0' setting, and the TBSS skeleton uses '1'.
+* _-os_ the stats file.
+* _-n_ and _-p_ specifies the randomisation should be used with 10000 permutations, and that GNU parallel should be used, respectively. 
+
+
+Outputs:
+* output_all.multimodal/stats_all.multimodal.tmi (the uncorrected stats file containing the T-stats (or Z stats for mediation), positive TFCE transformed T-stats, negative TFCE transformed T-stats)
+* output_all.multimodal/output_stats_all.multimodal.tmi/perm_maxTFCE_surf{SURF#}_tcon1.csv (the output permutation file for each surface)
+
