@@ -97,7 +97,7 @@ cd output_all.multimodal/
 tm_multimodal mmr -i_tmi stats_all.multimodal.tmi -mfwe
 ```
 
-[Recommended] (3) View the results using [tmi_viewer](https://github.com/trislett/tmi_viewer)!
+(3) [Recommended] View the results using [tmi_viewer](https://github.com/trislett/tmi_viewer)!
 
 If not installed, the instructions are at the bottom [here](https://github.com/trislett/TFCE_mediation/wiki/Install-TFCE_mediation)
 
