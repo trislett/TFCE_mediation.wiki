@@ -66,7 +66,10 @@ Two steps are necessary: analysis/randomisation, FWER correction
 (1) Statistical analysis using mmr-lr
 
 ```
-tm_multimodal mmr-lr -i_tmi all.multimodal.tmi -i predictor_resids.csv -c covars_std_dm.csv -sa 0 1 0 1 0 1 0 1 2 --tfce 2 .67 2 1 -st 0 0 0 0 0 0 0 0 1 -os -n 10000 -p 12
+tm_multimodal mmr-lr -i_tmi all.multimodal.tmi \
+-i predictor_resids.csv -c covars_std_dm.csv \
+-sa 0 1 0 1 0 1 0 1 2 --tfce 2 .67 2 1 -st 0 0 0 0 0 0 0 0 1 \
+-os -n 10000 -p 12
 ```
 
 Inputs:
