@@ -81,9 +81,8 @@ Input explanation:
 * _-sa_ specifies the adjacency sets to be used with each surface. In this case, the left and right side for each surface (the first eight inputs), the last one is for the TBSS skeleton (26 neighbour connectivity).
 * _--tfce_ specifies the TFCE settings of H and E. It must be entered in pairs. In this case, the first [0] setting is for the surface (2 .67), and the second [1] setting (2 1) is for analysis using the TBSS skeleton.
 * _-st_ specifies the TFCE settings to be used with each surface. In this case, the first eight surfaces use the '0' setting, and the TBSS skeleton uses '1'.
-* _-os_ the stats file.
+* _-os_ outputs the stats file.
 * _-n_ and _-p_ specifies the randomisation should be used with 10000 permutations, and that GNU parallel should be used, respectively. 
-
 
 Outputs:
 * output_all.multimodal/stats_all.multimodal.tmi (the uncorrected stats file containing the T-stats (or Z stats for mediation), positive TFCE transformed T-stats, negative TFCE transformed T-stats)
