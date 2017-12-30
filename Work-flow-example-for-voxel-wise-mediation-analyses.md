@@ -95,4 +95,4 @@ Output:
 
 ### 7) View results
 
-Use your favorite viewer. e.g., fslview, mricron, MRIcroGL, etc.
+Use your favourite viewer. e.g., [tmi_viewer](https://github.com/trislett/tmi_viewer), fslview, mricron, MRIcroGL, etc.
