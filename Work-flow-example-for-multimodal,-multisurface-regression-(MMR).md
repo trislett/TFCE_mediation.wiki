@@ -4,7 +4,7 @@
 
 Say that your study includes five different types data (4 freesurfer surface projected, 1 voxel-based):
 
-Note: all data MUST have the same subject of subjects.
+Note: all data MUST have the same set of subjects.
 
 In your current directory, an example of data files from multiple modalities would be:
 
