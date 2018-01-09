@@ -14,7 +14,7 @@ Features:
 - Many autothresholding algorithms available including: Otsu et al., Li et al., Yen et al., and Z threholding. (See Citations)
 - Extremely fast algorithm for applying Lapacian or Taubin (low-pass) smooth. e.g., ~1000 passes takes around one minute.
 - Easy export of background transparent images for creating figures.
-- Many new look-up tables (LUTs) that are specifically for visualising neuroimaging statistics.
+- Many new look-up tables (LUTs) that are specifically for visualising neuroimaging statistics, as well as all LUTs included with matplotlib.
 
 ### B) tm_slices
 
