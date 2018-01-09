@@ -10,7 +10,7 @@ Displays multimodal neuroimaging data (surfaces and volumes) in the same space f
 Features:
 
 - Multiple surfaces with vertex painting can be easily viewed with voxel images.
-- Voxel images can be viewed as: (1) surfaces using a marching cube algorithm, (2) Voxel contour, (3) and Voxel scalar field.
+- Voxel images can be viewed as: (1) surfaces using a marching cube algorithm, (2) voxel contour, (3) and voxel scalar field.
 - The default settings are optimized for viewing neuroimages. 
 - tmi_viewer is highly optimized for speed. 
 - Many autothresholding algorithms available including: Otsu et al., Li et al., Yen et al., and Z threholding. (See Citations)
@@ -33,7 +33,7 @@ Features:
 
 ***
 
-These programs relies on Mayavi, and setting can changed using the Mayavi interactive session. If you use it please cite: 
+These programs relies on Mayavi, and setting can changed using the Mayavi interactive session. If you use them please cite: 
 
 Ramachandran, P. and Varoquaux, G., _Mayavi. 3D Visualization of Scientific Data._ IEEE Computing in Science & Engineering, 13 (2), pp. 40-51 (2011).
 
