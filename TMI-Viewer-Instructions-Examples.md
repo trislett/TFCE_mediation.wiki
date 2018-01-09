@@ -1,4 +1,4 @@
-# tmi_viewer to view TMI files and other neuroimages
+# tmi_viewer to _view_ TMI files and other neuroimages
 
 The tmi_viewer package contains two programs:
 ### A) tmi_viewer
