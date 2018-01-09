@@ -1,7 +1,9 @@
-# tmi_viewer to view TMI files
+# tmi_viewer to view TMI files and other neuroimages
 
 The tmi_viewer package contains two programs:
 ### A) tmi_viewer
+
+![tmi_viewer example](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/doc/TMI_viewer_example.png)
 
 Displays multimodal neuroimaging data (surfaces and volumes) in the same space from a TMI file (although TMI files are not required).
 
@@ -15,6 +17,8 @@ Features:
 - Extremely fast algorithm for applying Lapacian or Taubin (low-pass) smooth. e.g., ~1000 passes takes around one minute.
 - Easy export of background transparent images for creating figures.
 - Many new look-up tables (LUTs) that are specifically for visualising neuroimaging statistics, as well as all LUTs included with matplotlib.
+
+![tmi_viewer LUTs](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/doc/TMI_VIEWER_LUTS.png)
 
 ### B) tm_slices
 
