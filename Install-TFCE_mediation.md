@@ -5,9 +5,10 @@ TFCE_mediation should work with any UNIX based system. It has been tested on Ubu
 ### Required
 
 * If TkInter is not already installed: [python-tk](https://wiki.python.org/moin/TkInter)
+* For Ubuntu 16.04 the python-dev package will need to be installed 
 
 For debian based systems:
-```sudo apt-get install python-tk```
+```sudo apt-get install python-dev python-tk```
 
 ### Recommended
 
