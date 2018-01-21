@@ -48,23 +48,31 @@ Note: for OSX you may need to turn off [SIP](http://osxdaily.com/2015/10/05/disa
 
 Quick install:
 
-Ubuntu 14.04
+1) Dependencies
+
+* Ubuntu 14.04
 ```
 sudo apt-get install tcl-vtk
 sudo apt-get install vtk6 python-vtk python-qt4
 ```
 
-Ubuntu 16.04
+* Ubuntu 16.04
 
 ```
 sudo apt-get install vtk6 python-vtk python-qt4
 ```
 
-For OSX:
-```brew install vtk```
+* OSX
 
-Install using PIP:
-```sudo -H pip install -U tmi_viewer```
+```
+brew install vtk
+```
+
+2) Install using PIP
+
+```
+sudo -H pip install -U tmi_viewer
+```
 
 ### [TM_ADDONS](https://github.com/trislett/tm_addons): Support files for Geodesic FWHM smoothing, Blender Scenes for PLY images, and more.
 
