@@ -48,8 +48,17 @@ Note: for OSX you may need to turn off [SIP](http://osxdaily.com/2015/10/05/disa
 
 Quick install:
 
-For Ubuntu:
-```sudo apt-get install vtk6 python-vtk python-qt4```
+Ubuntu 14.04
+```
+sudo apt-get install tcl-vtk
+sudo apt-get install vtk6 python-vtk python-qt4
+```
+
+Ubuntu 16.04
+
+```
+sudo apt-get install vtk6 python-vtk python-qt4
+```
 
 For OSX:
 ```brew install vtk```
