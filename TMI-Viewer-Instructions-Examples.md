@@ -241,7 +241,7 @@ note: these are the same two surfaces repeated. There could be just two.
 
 ## 3. Viewing the stats on the mid thickness surface
  
-a. Quicly viewing the left, surface area mask[0], contrast [0], with lh.midthickness surface object[0]. All default settings are used.
+_a. Quicly viewing the left, surface area mask[0], contrast [0], with lh.midthickness surface object[0]. All default settings are used._
  
 `tmi_viewer -i pFWER_stats_all.mmr.tmi -d 0 0 0`
  
@@ -253,7 +253,7 @@ The -d option takes the following input (the first three are required): {0 mask}
 We used: mask[0] lh.all.area.03B.mgh , contrast[0] tstat_pFWER_con1, Surface[0] lh.midthickness 
 With the default values for:  LUT (red-yellow), alpha (255; i.e., surface is fully visible), vmin (0.95), vmax (1.0)
 
-b. View both hemispheres with spatial smoothing
+_b. View both hemispheres with spatial smoothing._
 
 `tmi_viewer -i pFWER_stats_all.mmr.tmi -d 6 0 0 -d 7 0 1 -ss 10 -stype taubin`
 
@@ -264,13 +264,13 @@ b. View both hemispheres with spatial smoothing
 The -d option is called twice for the right and left hemispehere. In this example, the N-back 2v0 contrast is displayed. 10 iterations of spatial smoothing was performed using the Taubin (low-pass) algorithm to prevent smoothing.
  
  
-c. Viewing multiple contrasts on the same surface.
+_c. Viewing multiple contrasts on the same surface._
  
 `tmi_viewer -i pFWER_stats_all.mmr.tmi -d 6 0 6 tm-sunset_r -d 7 0 7 tm-sunset_r -d 6 1 6 tm-breeze_r 0 -d 7 1 7 tm-breeze_r 0`
  
 ![tmi_viewer bothcontrast](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/doc/wiki/ex2_both_contrasts.png)
   
-**OUTPUT
+**OUTPUT**
 
 ```
 ERROR: In /build/vtk-NWL3SN/vtk-5.10.1+dfsg/Common/vtkLookupTable.cxx, line 117
