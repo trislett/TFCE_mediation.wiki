@@ -263,7 +263,7 @@ _b. View both hemispheres with spatial smoothing._
  
 **Explanation**
   
-The -d option is called twice for the right and left hemispehere. In this example, the N-back 2v0 contrast is displayed. 10 iterations of spatial smoothing was performed using the Taubin (low-pass) algorithm to prevent smoothing.
+The -d option is called twice for the right and left hemispehere. In this example, the N-back 2v0 contrast is displayed. 10 iterations of spatial smoothing was performed using the Taubin (low-pass) algorithm to prevent surface object shrinkage.
  
  
 _c. Viewing multiple contrasts on the same surface._
