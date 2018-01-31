@@ -250,7 +250,9 @@ _a. Quicly viewing the left, surface area mask[0], contrast [0], with lh.midthic
  **Explanation**
  
 The -d option takes the following input (the first three are required): {0 mask} {1 contrast} {2 surface} {3 LUT} {4 alpha} {5 vmin} {6 vmax}
+
 We used: mask[0] lh.all.area.03B.mgh , contrast[0] tstat_pFWER_con1, Surface[0] lh.midthickness 
+
 With the default values for:  LUT (red-yellow), alpha (255; i.e., surface is fully visible), vmin (0.95), vmax (1.0)
 
 _b. View both hemispheres with spatial smoothing._
