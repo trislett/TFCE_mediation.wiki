@@ -280,4 +280,4 @@ vtkLookupTable (0xc5e7ca0): Bad table range: [0.95, 0.701816]
   
 **Explanation**
     
-The -d option is called 4 times. The L/R positive contrast and the L/R negative contrast. For the positiv and negative contrasts different LUTs are input. Importantly, the alpha for the first two surfaces is 255 (i.e., full visiable) which the alpha for the next two surfaces is 0 (i.e., the backgroud surface is invisiable). An error is output because the `Mask[7]	rh.all.nbackS8.03B.mgh 	 [0.0000, 0.7018]` value is less than .95 (the minimum value). 
+The -d option is called 4 times. The L/R positive contrast and the L/R negative contrast. For the positiv and negative contrasts different LUTs are input. Importantly, the alpha for the first two surfaces is 255 (i.e., full visiable) which the alpha for the next two surfaces is 0 (i.e., the backgroud surface is invisiable). An error is given because the `Mask[7]	rh.all.nbackS8.03B.mgh 	 [0.0000, 0.7018]` value is less than .95 (the minimum value). 
