@@ -181,6 +181,53 @@ optional arguments:
   -v, --version         show program's version number and exit
 ```
 
+***
 
+## 2. Outputing the statistics from a TMI file
 
+TMI files can contain multiple modalities in a single file so it may be necessary to view what is in the file before attempting to visualize the images. Therefore, it is recommended to view a text summary of the mask, contrastis, and statistics prior to using tmi_viewer.
+
+In this example, the TMI file is: `pFWER_stats_all.mmr.tmi` (1-p stats after undergoing family-wise error rate correction for all masks)
+
+View the stats:
+`tmi_viewer -i pFWER_stats_all.mmr.tmi -os`
+
+OUTPUT
+
+```
+ --- Subject/Contrast[0]: tstat_pFWER_con1 ---
+
+Mask[0]	lh.all.area.03B.mgh 	 [0.0000, 0.9784]
+Mask[1]	rh.all.area.03B.mgh 	 [0.0000, 0.9553]
+Mask[2]	lh.all.thickness.03B.mgh 	 [0.0000, 0.9497]
+Mask[3]	rh.all.thickness.03B.mgh 	 [0.0000, 0.8226]
+Mask[4]	lh.all.ICVF.03B.mgh 	 [0.0000, 0.9881]
+Mask[5]	rh.all.ICVF.03B.mgh 	 [0.0000, 0.9441]
+Mask[6]	lh.all.nbackS8.03B.mgh 	 [0.0000, 0.9993]
+Mask[7]	rh.all.nbackS8.03B.mgh 	 [0.0000, 0.9993]
+
+ --- Subject/Contrast[1]: negtstat_pFWER_con1 ---
+
+Mask[0]	lh.all.area.03B.mgh 	 [0.0000, 0.0000]
+Mask[1]	rh.all.area.03B.mgh 	 [0.0000, 0.0000]
+Mask[2]	lh.all.thickness.03B.mgh 	 [0.0000, 0.0000]
+Mask[3]	rh.all.thickness.03B.mgh 	 [0.0000, 0.0014]
+Mask[4]	lh.all.ICVF.03B.mgh 	 [0.0000, 0.0000]
+Mask[5]	rh.all.ICVF.03B.mgh 	 [0.0000, 0.0035]
+Mask[6]	lh.all.nbackS8.03B.mgh 	 [0.0000, 0.9818]
+Mask[7]	rh.all.nbackS8.03B.mgh 	 [0.0000, 0.7018]
+
+ --- Surfaces ---
+
+Surface[0]	lh.midthickness
+Surface[1]	rh.midthickness
+Surface[2]	lh.midthickness
+Surface[3]	rh.midthickness
+Surface[4]	lh.midthickness
+Surface[5]	rh.midthickness
+Surface[6]	lh.midthickness
+Surface[7]	rh.midthickness
+```
+
+**Explanation**
 
