@@ -46,7 +46,7 @@ Ramachandran, P. and Varoquaux, G., _Mayavi. 3D Visualization of Scientific Data
 
 `tmi_viewer -h`
 
-OUTPUT:
+**OUTPUT**
 
 ```
 usage: tmi_viewer [-h] (-i *.tmi | --no-tmi | --plotluts) [-d * [* ...]]
@@ -192,7 +192,7 @@ In this example, the TMI file is: `pFWER_stats_all.mmr.tmi` (1-p stats after und
 View the stats:
 `tmi_viewer -i pFWER_stats_all.mmr.tmi -os`
 
-OUTPUT
+**OUTPUT**
 
 ```
  --- Subject/Contrast[0]: tstat_pFWER_con1 ---
@@ -231,3 +231,53 @@ Surface[7]	rh.midthickness
 
 **Explanation**
 
+The output provides four important pieces of information.
+
+1. There are two contrasts [0] tstat_pFWER_con1 and [1] negtstat_pFWER_con1 
+2. There are eight masks [0] lh.all.area.03B.mgh ... [7]	rh.all.nbackS8.03B.mgh
+3. There are eigth surface objects [0]	lh.midthickness ... [7]	rh.midthickness
+note: these are the same two surfaces repeated. There could be just two. 
+4. The maximum and minimum values (in this case, 1-p FWER corrected) are included for each mask.
+
+## 3. Viewing the stats on the mid thickness surface
+ 
+a. Quicly viewing the left, surface area mask[0], contrast [0], with lh.midthickness surface object[0]. All default settings are used.
+ 
+`tmi_viewer -i pFWER_stats_all.mmr.tmi -d 0 0 0`
+ 
+ ![tmi_viewer quickview](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/doc/wiki/ex1_quickview.png)
+ 
+ **Explanation**
+ 
+The -d option takes the following input (the first three are required): {0 mask} {1 contrast} {2 surface} {3 LUT} {4 alpha} {5 vmin} {6 vmax}
+We used: mask[0] lh.all.area.03B.mgh , contrast[0] tstat_pFWER_con1, Surface[0] lh.midthickness 
+With the default values for:  LUT (red-yellow), alpha (255; i.e., surface is fully visible), vmin (0.95), vmax (1.0)
+
+b. View both hemispheres with spatial smoothing
+
+`tmi_viewer -i pFWER_stats_all.mmr.tmi -d 6 0 0 -d 7 0 1 -ss 10 -stype taubin`
+
+ ![tmi_viewer bothhemi](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/doc/wiki/ex2_both_hemi.png)
+ 
+**Explanation**
+  
+The -d option is called twice for the right and left hemispehere. In this example, the N-back 2v0 contrast is displayed. 10 iterations of spatial smoothing was performed using the Taubin (low-pass) algorithm to prevent smoothing.
+ 
+ 
+c. Viewing multiple contrasts on the same surface.
+ 
+`tmi_viewer -i pFWER_stats_all.mmr.tmi -d 6 0 6 tm-sunset_r -d 7 0 7 tm-sunset_r -d 6 1 6 tm-breeze_r 0 -d 7 1 7 tm-breeze_r 0`
+ 
+![tmi_viewer bothcontrast](https://github.com/trislett/TFCE_mediation/blob/master/tfce_mediation/doc/wiki/ex2_both_contrasts.png)
+  
+**OUTPUT
+
+```
+ERROR: In /build/vtk-NWL3SN/vtk-5.10.1+dfsg/Common/vtkLookupTable.cxx, line 117
+vtkLookupTable (0xc5e7ca0): Bad table range: [0.95, 0.701816]
+  ```
+  
+  
+**Explanation**
+    
+The -d option is called 4 times. The L/R positive contrast and the L/R negative contrast. For the positiv and negative contrasts different LUTs are input. Importantly, the alpha for the first two surfaces is 255 (i.e., full visiable) which the alpha for the next two surfaces is 0 (i.e., the backgroud surface is invisiable). An error is output because the `Mask[7]	rh.all.nbackS8.03B.mgh 	 [0.0000, 0.7018]` value is less than .95 (the minimum value). 
