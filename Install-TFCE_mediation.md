@@ -40,7 +40,7 @@ source python2env/bin/activate
 pip install -U tfce-mediation
 ```
 
-Maybe add the sourced environment to your bashrc (`echo source python2env/bin/activate >> ~/.bashrc`)
+Maybe add the sourced environment to your bashrc (`echo source $PWD/python2env/bin/activate >> ~/.bashrc`)
 
 ##### Option 3 (install from source)
 
