@@ -26,14 +26,26 @@ or
 
 # Installation
 
+##### Option 1 (System-wide PIP installation)
 
 PIP Install (recommended) The python dependencies will automatically be installed.
 ```
 sudo -H pip install -U tfce-mediation
 ```
-OR 
+##### Option 2 (using a virtual environment)
 
-Install from source (requires the following python packages: numpy, scipy, matplotlib, nibabel, cython, scikit-learn, joblib):
+Python 2
+```
+virtualenv python2env
+source python2env/bin/activate
+pip install -U tfce-mediation
+```
+
+Maybe add the sourced environment to your bashrc (`echo source python2env/bin/activate >> ~/.bashrc`)
+
+##### Option 3 (install from source)
+
+requires the following python packages: numpy, scipy, matplotlib, nibabel, cython, scikit-learn, joblib):
 
 ```
 git clone https://github.com/trislett/TFCE_mediation.git
