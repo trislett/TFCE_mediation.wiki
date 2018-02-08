@@ -34,7 +34,6 @@ sudo -H pip install -U tfce-mediation
 ```
 ##### Option 2 (using a virtual environment)
 
-Python 2
 ```
 virtualenv python2env
 source python2env/bin/activate
