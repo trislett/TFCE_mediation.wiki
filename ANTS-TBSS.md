@@ -1,3 +1,6 @@
+**THIS PAGE IS OBSOLETE. A NEW VERSION OF SCRIPTS WILL BE RELEASED SOON!**
+
+
 Creation of the TBSS skeleton using ANTS. There are essentially two steps:
 (a) Inter-modality, intrasubject registration of the DWI image to subject T1w image
 (b) Non-linear registration of subject T1w image the MNI152 1mm brain template
