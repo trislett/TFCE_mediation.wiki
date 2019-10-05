@@ -1,6 +1,6 @@
 **ants_tbss is released! Please go here: https://github.com/trislett/ants_tbss**
 
-**THIS PAGE IS OBSOLETE. A NEW VERSION OF SCRIPTS WILL BE RELEASED SOON!**
+**THIS PAGE IS OBSOLETE. A NEW VERSION OF SCRIPTS WILL BE RELEASED SOON! (See above!)**
 
 
 Creation of the TBSS skeleton using ANTS. There are essentially two steps:
