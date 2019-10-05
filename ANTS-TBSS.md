@@ -1,3 +1,5 @@
+**ants_tbss is released! Please go here: https://github.com/trislett/ants_tbss**
+
 **THIS PAGE IS OBSOLETE. A NEW VERSION OF SCRIPTS WILL BE RELEASED SOON!**
 
 
