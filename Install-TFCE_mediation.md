@@ -30,7 +30,7 @@ or
 
 PIP Install (recommended) The python dependencies will automatically be installed.
 ```
-sudo -H pip install -U tfce-mediation
+sudo -H pip install -U git+https://github.com/trislett/TFCE_mediation.git
 ```
 ##### Option 2 (using a virtual environment)
 
