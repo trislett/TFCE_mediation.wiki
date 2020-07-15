@@ -35,9 +35,9 @@ sudo -H pip install -U git+https://github.com/trislett/TFCE_mediation.git
 ##### Option 2 (using a virtual environment)
 
 ```
-virtualenv python2env
-source python2env/bin/activate
-pip install -U tfce-mediation
+virtualenv python_env
+source python_env/bin/activate
+pip install -U git+https://github.com/trislett/TFCE_mediation.git
 ```
 
 Maybe add the sourced environment to your bashrc (`echo source $PWD/python2env/bin/activate >> ~/.bashrc`)
